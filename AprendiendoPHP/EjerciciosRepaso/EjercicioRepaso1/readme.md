@@ -1,0 +1,15 @@
+## Ejercicio 1 — Inventario con sesión (CRUD mínimo)
+- Crea una variable de persistencia (session) `inventory` con estructura `[{sku, name, price, stock}, ...]`.
+- Muestra el inventario en una sección de HTML en forma de tabla.
+- Crea un formulario **POST** para **añadir** productos (campos requeridos):
+    - `id` (string único)
+    - `name` (string)
+    - `price` (number > 0)
+    - `stock` (number ≥ 0)
+- En cada fila:
+    - Botón **Eliminar** que borre el producto por `sku`.
+    - Formulario **Modificar precio** que actualice el `price` del producto.
+- Validaciones:
+    - `id` obligatorio y **único** (si existe, error y no crea nuevo producto).
+    - `price` > 0, `stock` ≥ 0.
+- Al final de la tabla, muestra **totales**: `totalUnits` y `inventoryValue = Sumatorio(price*stock)`.

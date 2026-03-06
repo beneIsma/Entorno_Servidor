@@ -1,0 +1,17 @@
+h1 {
+    margin: 20px 600px;
+    color: #3a0525;
+
+}
+button {
+    border: 2px solid #000319;
+    margin: 0 600px;
+    transition: 1s;
+    color: white;
+    background-color: #6b7ba5;
+}
+button:hover {
+    transform: scale(1.05);
+    color: white;
+    background-color: #44bd32;
+}

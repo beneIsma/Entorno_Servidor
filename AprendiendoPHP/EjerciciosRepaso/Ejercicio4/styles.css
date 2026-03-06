@@ -1,0 +1,35 @@
+body {
+    background-color: #efeaea;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    width: 20%  ;
+}
+label {
+    padding: 2px;
+    text-align: center;
+}
+input {
+    background: linear-gradient(2rad, #ffffff,2px, #c5ddd4);
+    text-align: center;
+    font-size: medium;
+
+}
+
+#btn {
+    margin-top: 10px;
+    cursor: pointer;
+    width: auto;
+    background-color: #d5dbdf;
+}
+#btnStock {
+    margin-top: 2px;
+}
+
+#btn:hover {
+    transition: 0.6s all;
+    border-radius: 80px;
+    background-color: #6b7ba5;
+    color: whitesmoke;
+}

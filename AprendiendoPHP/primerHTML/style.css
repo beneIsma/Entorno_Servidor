@@ -1,0 +1,46 @@
+.contenedor {
+    margin-left: 25%;
+    border : solid;
+    border-color: darkgrey;
+    padding: 40px;
+    width: 200px;
+}
+.Users {
+    padding: 20px;
+    font-size: medium;
+    text-align: center;
+    color: seagreen;
+}
+#cuadro {
+    text-align: center;
+    background: cornsilk;
+}
+#bordeUser {
+    border-color: black;
+    background: antiquewhite;
+}
+#bordePass {
+    margin-left: 16px;
+    border-color: black;
+    background: antiquewhite;
+}
+.password {
+    font-size: medium;
+    text-align: center;
+    color: seagreen;
+}
+p {
+    color: red;
+}
+h1 {
+    color: brown;
+    margin-left: 12px;
+    border: solid;
+}
+button {
+    margin-top: 15px;
+    margin-left: 50px;
+    width: 100px;
+    background: lightblue;
+}
+

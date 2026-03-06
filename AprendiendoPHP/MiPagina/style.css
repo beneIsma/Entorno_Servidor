@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    padding: 20px;
+}
+h2 {
+    color: black;
+}
+form {
+    background-color: navajowhite;
+    padding: 15px;
+    border-radius: 8px;
+    width: 50%;
+    box-shadow: 2px 2px 20px #cb7474, 8px 8px 8px #bc3333, 12px 12px 12px #ca1c1c, 20px 20px 20px #ff0000;
+}
+input, select {
+    margin: 5px 0;
+    padding: 8px;
+    width: 100%;
+}
+input[type="submit"] {
+    background-color: green;
+    color: white;
+    border: none;
+}
+input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+.alumnos {
+    margin: 4% 40%;
+    border-color: lightblue;
+    box-shadow: 4px 4px 4px 4px blue;
+    border: 2px solid;
+
+}
+#alum {
+    text-align: center;
+    margin: 4% 40%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}

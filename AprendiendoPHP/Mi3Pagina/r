@@ -1,0 +1,34 @@
+Objetivo
+
+Crear un sistema de login para una plataforma de clientes, donde cada cliente tiene:
+
+email
+
+password
+
+nombre
+
+tipo_cliente (puede ser 'normal' o 'premium')
+
+📁 Archivos del proyecto
+
+index.php
+Página principal donde se carga el contenido y se incluye el formulario de acceso.
+
+clienteLogin.php
+Formulario HTML de acceso para los clientes. Debe incluir campos para email y password y mostrar mensajes de error si las credenciales son incorrectas.
+
+clientePanel.php
+Panel privado de clientes. Debe mostrar un mensaje como:
+Bienvenido [nombre], eres un cliente de tipo [tipo_cliente]
+Además, incluye un formulario con un botón Cerrar sesión que cierre la sesión y redirija a index.php.
+
+🧠 Lógica adicional
+
+Usa un array de clientes dentro de algún archivo PHP (puede ser un archivo incluido como clientes.php).
+
+Usa sesiones (session_start()) para mantener el login.
+
+El login debe validar contra los datos del array.
+
+Si se intenta acceder directamente a clientePanel.php sin iniciar sesión, se debe redirigir a index.php.

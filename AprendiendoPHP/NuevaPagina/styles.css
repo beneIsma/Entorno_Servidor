@@ -1,0 +1,43 @@
+#Titulo1 {
+    text-align: center;
+    font-size: xxx-large;
+    color: blueviolet;
+    font-family: "Baskerville Old Face";
+}
+.contenedor {
+    background: burlywood;
+    border: aqua;
+    border-radius: 100px;
+    text-align: center;
+    border: 2px solid;
+    border-color: red;
+}
+#alumno {
+    border: aquamarine solid;
+    border-radius: 20%;
+    text-align: center;
+    margin-left: 110px;
+    width: 300px;
+    background: antiquewhite;
+}
+#Titulo2 {
+    text-align: center;
+    color: blueviolet;
+    font-family: Bahnschrift;
+    font-size: xxx-large;
+}
+#form {
+    border-color: red;
+    background: burlywood;
+    border: solid;
+    padding: 20px;
+}
+#nombre {
+    padding: 20px 2px 2px;
+}
+#apellido {
+    padding: 20px 2px 2px;
+}
+#grado {
+
+}

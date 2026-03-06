@@ -1,0 +1,16 @@
+Login
+
+Crear un programa HTML, donde tendremos un array de usuarios (objetos) los cuales tienen una estructura:
+- {email, password, nombre, rol}
+
+Lo que vamos a hacer es lo siguiente:
+- Crearemos otros dos archivos diferentes. En total serán 3 archivos.
+-       index.php (Aqui cargaremos el html global).
+-     loginForm.php (Formulario de login).
+-       control.php (Panel de control de un usuario).
+
+Podremos crear otros archivos para separar lógica si necesitáis.
+
+En formulario de login, tendremos los mensajes de error si un usuario no se identifica de forma correcta.
+
+En panel de control, tendremos un texto que ponga, Hola [nombre] y un botón dentro de un formulario que ponga [Salir]

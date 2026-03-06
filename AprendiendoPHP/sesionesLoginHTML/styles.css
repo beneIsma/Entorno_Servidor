@@ -1,0 +1,79 @@
+* {
+    transition: all 0.5s;
+}
+#formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px auto;
+}
+.contenedor {
+    border: 2px solid darkgrey;
+    background-color: #ccb899;
+    border-radius: 10px;
+    margin: 100px 500px;
+}
+body {
+    background-color: lightblue;
+}
+label{
+    font-family: Century Gothic;
+    margin: 20px auto ;
+    color: white;
+    font-size: large;
+    font-style: italic;
+    padding: 6px;
+    border: 2px solid #35837c;
+    border-radius: 10px;
+    box-shadow: 4px 4px 4px #6b7ba5;
+    background-color: black;
+}
+label:hover {
+    transform: scale(0.9);
+    cursor: pointer;
+    border-radius: 10px;
+}
+input {
+    font-size: medium;
+    font-family: cursive;
+    background-color: antiquewhite;
+    background: linear-gradient(to left,#00ffbc, #ffffff);
+
+}
+button {
+    margin: 10px auto;
+    background-color: #269ee8;
+}
+button:hover {
+    background-color: green;
+    padding: 3px;
+}
+p {
+    text-align: center;
+    color: #fb0000;
+    font-family: "Book Antiqua";
+    font-size: xx-large;
+}
+#p {
+    text-align: center;
+    color: darkolivegreen;
+}
+.contenedorPanel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: lightblue;
+    border-radius: 10px;
+    margin: 100px 500px;
+}
+#p2 {
+    text-align: center;
+    color: darkolivegreen;
+}
+#boton {
+    text-align: center;
+    color: #300eca;
+
+}
+
